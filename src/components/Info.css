@@ -1,0 +1,45 @@
+/* Info.css */
+
+.movies-page{
+    padding:40px;
+    text-align:center;
+}
+
+.movies-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.movie-card{
+    width:300px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0px 0px 10px gray;
+}
+
+.movie-card img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.movie-card h2{
+    margin:10px;
+}
+
+.movie-card button{
+    margin:15px;
+    padding:12px 25px;
+    border:none;
+    background:red;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.movie-card button:hover{
+    background:black;
+}

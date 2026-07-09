@@ -1,0 +1,50 @@
+/* Home.css */
+
+.banner{
+    background:url("https://t3.ftcdn.net/jpg/03/74/28/58/360_F_374285858_KzJ88FysqJ79AhyNPW2lqnBtsRTokuav.jpg");
+    background-size:cover;
+    background-position:center;
+    height:500px;
+    color:white;
+    text-align:center;
+    padding-top:150px;
+}
+
+.banner h1{
+    font-size:60px;
+}
+
+.banner p{
+    font-size:24px;
+}
+
+.home-btn{
+    padding:15px 35px;
+    border:none;
+    background:red;
+    color:white;
+    font-size:20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.home-btn:hover{
+    background:black;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0px 0px 10px gray;
+}
